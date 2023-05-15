@@ -8,7 +8,7 @@
 - [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
 
 ### Other products
-- [Meedoeninlimburg wordpress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
 - [Garage logo design](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/garage-logo)
 - [SOLK animation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-animation)
 - [SOLK website updates](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-updates)
