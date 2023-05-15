@@ -1,15 +1,16 @@
-## Home
-- [Home](https://git.fhict.nl/I479233/smart-mobile-semester-4/-/wikis/home)
-
-## Launch week
-- [Launch week](https://git.fhict.nl/I479233/launchweek-s4/-/wikis/home)
+## General
+- [Home](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/Semester-5-internship-portfolio)
+- [Reading guide]()
 
 ## Project products
-- [Volledig proftaak proces](https://git.fhict.nl/I461328/smart-mobile-proftaak/-/wikis/home)
+- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
 
 ## Other products
-- [Concepting](https://git.fhict.nl/I479233/smart-mobile-semester-4/-/wikis/concepting)
-- [Design](https://git.fhict.nl/I479233/smart-mobile-semester-4/-/wikis/design)
-- [Professional Skills](https://git.fhict.nl/I479233/smart-mobile-semester-4/-/wikis/professional-skills)
-- [Software](https://git.fhict.nl/I479233/smart-mobile-semester-4/-/wikis/software)
-- [Hardware](https://git.fhict.nl/I479233/smart-mobile-semester-4/-/wikis/hardware)
+- [Garage logo design](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/garage-logo)
+- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+
+## Learning outcomes
+- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
