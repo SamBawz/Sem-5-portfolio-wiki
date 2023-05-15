@@ -1,8 +1,8 @@
-### Introduction
+## Introduction
 
 During my internship I was asked to design a logo for a new car park. I was only given one requirement, which was that the logo had to be similar to that of an existing company owned by the same business owner. I then had to incorporate the new logo into the old office paper design.
 
-### Process
+## Process
 
 The first thing I did was try to match the style of the existing logo. This style was admittedly a little dated, but I used part of the original logo in my final design, as requested by the client.
 
@@ -22,7 +22,7 @@ I combined the results with the existing word logo in various ways before sendin
 
 `The various logos`
 
-### Results
+## Results
 
 In the end the client was very happy with this particular design.
 
