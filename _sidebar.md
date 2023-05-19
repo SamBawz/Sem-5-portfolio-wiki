@@ -13,10 +13,9 @@
 - [SOLK animation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-animation)
 - [SOLK website updates](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-updates)
 - [euPrevent inspiration guide book](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-inspiration-guide)
-- [euPrevent profile book](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-profile-book)
 - [euPrevent mails](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-mails)
 - [euPrevent flyers](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-flyers)
-- [euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
+- [!euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
 
 <hr>
 
