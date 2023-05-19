@@ -6,7 +6,7 @@ During my internship I was asked to design a logo for a new car park. I was only
 
 The first thing I did was try to match the style of the existing logo. This style was admittedly a little dated, but I used part of the original logo in my final design, as requested by the client.
 
-![Initial_logo](uploads/228869c60fca29654461f8cf0ad962cc/Initial_logo.png)
+<img src="uploads/228869c60fca29654461f8cf0ad962cc/Initial_logo.png"  width="50%">
 
 `The initial logo`
 
@@ -26,7 +26,8 @@ I combined the results with the existing word logo in various ways before sendin
 
 In the end the client was very happy with this particular design.
 
-![result_4x](uploads/7017e8e2ae5e9d20b6c693433c7dfbd9/result_4x.png)
+<img src="uploads/7017e8e2ae5e9d20b6c693433c7dfbd9/result_4x.png"  width="50%">
+
 
 `The final result`
 
