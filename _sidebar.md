@@ -8,14 +8,14 @@
 - [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
 
 ### Other products
-- [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/meedoeninlimburg)
 - [Garage logo design](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/garage-logo)
 - [SOLK animation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-animation)
 - [SOLK website updates](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-updates)
-- [euPrevent inspiration guide book](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
-- [euPrevent profile book](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
-- [euPrevent mails](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
-- [euPrevent flyers](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [euPrevent inspiration guide book](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-inspiration-guide)
+- [euPrevent profile book](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-profile-book)
+- [euPrevent mails](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-mails)
+- [euPrevent flyers](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-flyers)
 
 <hr>
 
