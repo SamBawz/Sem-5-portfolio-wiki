@@ -5,7 +5,13 @@
 <hr>
 
 ### Project products
-- [??](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/)
+- [!JavaScript study](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/javaScript-study)
+- [!Trend analysis](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/trend-analysis)
+- [!Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
+- [!List of recommended tools](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/list-of-tools)
+- [!Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
+- [!MVP findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/MVP-findings)
+- [!Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
 
 ### Other products
 - [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/meedoeninlimburg)
