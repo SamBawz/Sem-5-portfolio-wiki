@@ -5,6 +5,7 @@
 <hr>
 
 ### Project products
+- [!Project plan](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - [!JavaScript study](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/javaScript-study)
 - [!Trend analysis](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/trend-analysis)
 - [!Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
