@@ -1,6 +1,6 @@
 ### General
 - [Home](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/Semester-5-internship-portfolio)
-- [Reading guide]()
+- [Reading guide](https://www.sambawz.nl/semester-5/project/Reading-guide.pdf)
 
 <hr>
 
