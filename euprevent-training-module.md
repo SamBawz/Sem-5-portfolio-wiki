@@ -6,7 +6,7 @@ Because this project was made within a Wink installation, I consider it to be re
 ## The process
 To fulfill this assignment, I needed to create a model, two views and a controller (CakePHP separates a website's logic into these components).
 
-My model consisted of an array of 'chapter' objects with properties identifying them as either parent (chapters), normal (sub-chapters) or bibliographies. These values were needed to determine where they would appear on the page. A subchapter always contains a chapter, and some chapters contain a bibliography at the end. 
+My model consisted of an array of 'chapter' objects with properties identifying them as either parent (chapters), normal (sub-chapters) or bibliographies. These values were needed to determine where they would appear on the page. A subchapter is always contained in a chapter, and some chapters contain a bibliography at the end. 
 
 `(Note: Usually you use a database table as a model, but this isn't a product that's going to need to change in the future. That's why a hardcoded array will do for now.)`
 
