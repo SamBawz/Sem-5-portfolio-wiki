@@ -1,4 +1,5 @@
 ## Introduction
+To understand how most developers view the current JavaScript landscape and why, I conducted a trend analysis. The conclusions drawn in this document will be used to select which JavaScript tools fit Eyetractive's work stack and expertise.
 
 ## Research questions involved
 - What does the JavaScript landscape currently look like?
