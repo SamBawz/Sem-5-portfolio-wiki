@@ -2,8 +2,8 @@
 To understand how most developers view the current JavaScript landscape and why, I conducted a trend analysis. The conclusions drawn in this document will be used to select which JavaScript tools fit Eyetractive's work stack and expertise.
 
 ## Research questions involved
-- What does the JavaScript landscape currently look like?
-- "What tools are currently popular and why?
+- "What does the JavaScript landscape currently look like?"
+- "What tools are currently popular and why?"
 
 ## Research methods included
 - <img src="uploads/bf442c43a4b6b82c7c495cbd0c2af108/logo-library.png" width="20"/> Design pattern search 
