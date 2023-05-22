@@ -15,9 +15,9 @@ My model consisted of an array of 'chapter' objects with properties identifying 
 Finally, I needed to use CakePHP's form helpers to automatically generate a form from the model. When the user submits this form, the controller takes over and translates the answers into a usable array. It then redirects the user to the view where the PDF will be built. This view takes the necessary information from the controller and filters it into the desired structure. The CakePHP PDF plugin converts the HTML page into a PDF.
 
 ## The result
+![image](uploads/e73efbffd9938b879b35f5cf52e7eb56/image.png)
 
-https://youtu.be/73K4uphlFoo
+An example video of the webpage in action can be found [here](https://youtu.be/73K4uphlFoo).
 
-**Screenshot**
 
 
