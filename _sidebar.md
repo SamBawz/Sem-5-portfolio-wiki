@@ -21,7 +21,7 @@
 - [Trend analysis](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/trend-analysis)
 - [Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
 - [List of recommended tools](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/list-of-tools)
-- [!Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
+- [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
 - [!MVP findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/MVP-findings)
 - [!Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
 - [!Wink file upload](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/file-upload)
