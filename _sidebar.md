@@ -1,7 +1,11 @@
 ### General
 - [Home](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/Semester-5-internship-portfolio)
 - [Reading guide](https://www.sambawz.nl/semester-5/project/Reading-guide.pdf)
-- [Internship preparation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/preparation)
+### Internship preparation
+  - [Personal portfolio](https://sambawz.nl/)
+  - [CV](https://sambawz.nl/semester-4/CV-Sam-Bos.pdf)
+  - [Project proposal](https://sambawz.nl/semester-4/Project-Proposal-Sam-Bos.pdf)
+
 
 <hr>
 
