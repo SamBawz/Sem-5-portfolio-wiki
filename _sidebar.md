@@ -1,6 +1,7 @@
 ##### General
 - [Home](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/Semester-5-internship-portfolio)
 - [Reading guide](https://www.sambawz.nl/semester-5/project/Reading-guide.pdf)
+- [!Reflection](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/reflection)
 ##### Internship preparation
   - [Personal portfolio](https://sambawz.nl/)
   - [CV](https://sambawz.nl/semester-4/CV-Sam-Bos.pdf)
@@ -38,5 +39,3 @@
 - [!Investigative Problem Solving](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/investigative-problem-solving)
 - [!Personal Leadership](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-leadership)
 - [!Targeted Interaction](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/targeted-interaction)
-
-##### [!Reflection](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/reflection)
