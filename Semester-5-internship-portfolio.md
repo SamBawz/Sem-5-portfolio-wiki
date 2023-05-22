@@ -1,1 +1,2 @@
-Welcome to my internship portfolio! 
+### Welcome to my internship portfolio! 
+Here you will be able to find a short summary and description of all my products. **I recommend reading the [reading guide]() that goes along with this portfolio to better understand the processes behind my products.**
