@@ -5,7 +5,7 @@
 ##### Management
 - [!Excel timesheet]() 
 - [!Logbook]() 
-- [!Trello]() 
+- [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage) 
 - [!Outlook agenda]()
 ##### Internship preparation
   - [Personal portfolio](https://sambawz.nl/)
