@@ -1,7 +1,7 @@
-### General
+##### General
 - [Home](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/Semester-5-internship-portfolio)
 - [Reading guide](https://www.sambawz.nl/semester-5/project/Reading-guide.pdf)
-### Internship preparation
+##### Internship preparation
   - [Personal portfolio](https://sambawz.nl/)
   - [CV](https://sambawz.nl/semester-4/CV-Sam-Bos.pdf)
   - [Project proposal](https://sambawz.nl/semester-4/Project-Proposal-Sam-Bos.pdf)
@@ -9,7 +9,7 @@
 
 <hr>
 
-### Project products
+##### Project products
 - [!Project plan](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - [!JavaScript study](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/javaScript-study)
 - [!Trend analysis](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/trend-analysis)
@@ -19,7 +19,7 @@
 - [!MVP findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/MVP-findings)
 - [!Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
 
-### Other products
+##### Other products
 - [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/meedoeninlimburg)
 - [Garage logo design](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/garage-logo)
 - [SOLK animation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-animation)
@@ -31,7 +31,7 @@
 
 <hr>
 
-### Learning outcomes
+##### Learning outcomes
 - [!Professional duties](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/professional-duties)
 - [!Situation-orientation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/situation-orientation)
 - [!Future-Oriented Organisation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/future-oriented-organisation)
