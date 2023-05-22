@@ -1,5 +1,5 @@
 
 ## Results
-![image](uploads/d2dd7f848851f9f01987229da38b47db/image.png)
+Click on the image below to see the webpage in action.
 
-An example video of the webpage in action can be found [here](https://youtu.be/NlXezSxU9QU).
+[![](uploads/d2dd7f848851f9f01987229da38b47db/image.png)](https://youtu.be/NlXezSxU9QU "GPX file upload demo video")
