@@ -14,3 +14,4 @@
 - [!euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
 
 ### Why I think I fulfill this learning outcome
+During my internship I've had to complete several assignments pertaining to design or front-end web development. In some cases I've even had to write back-end PHP code, which was one of my goals in the project proposal (to better understand fullstack development). Multiple research documents also fulfill the requirements of this learning outcome, as Media focuses on 
