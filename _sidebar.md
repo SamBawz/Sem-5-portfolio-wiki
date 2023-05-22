@@ -38,3 +38,5 @@
 - [!Investigative Problem Solving](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/investigative-problem-solving)
 - [!Personal Leadership](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-leadership)
 - [!Targeted Interaction](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/targeted-interaction)
+
+#### [!Reflection](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/reflection)
