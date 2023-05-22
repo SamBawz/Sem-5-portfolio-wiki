@@ -25,6 +25,13 @@ I included some research methods in the problem definition because I did not fee
 - <img src="uploads/b5256b4c2fa6552b5ef45ab775b07feb/logo-stepping-stones.png" width="20"/> Requirement list
 
 ## Conclusions
+By defining the identified issues and processing the research from the discover phase, I'm able to define a clear scope and goal for the project. The problem definition contains answers to the following key questions:
+- "What is the most common cause of all problems?"
+- "Who has these problems?"
+- "What are the goals?"
+- "What are the side-effects to be avoided?"
+- "What problems fall outside of the scope?"
+- "What are the requirements for the project?"
 
 ## The result
 The PDF can be found [here](https://www.sambawz.nl/semester-5/project/Problem-definition.pdf).
