@@ -5,4 +5,4 @@ To better understand the scope of the project and define the technical possibili
 - 
 
 ## The result
-
+The PDF can be found [here](https://www.sambawz.nl/semester-5/project/JavaScript-study.pdf).
