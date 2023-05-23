@@ -1,7 +1,7 @@
 ## Introduction
 One of the final products of euPrevent was the creation of a website where the user could select parts of a training module to be included in a PDF. The PDF will then be generated based on the users choices. This was one of the more complicated products and required me to use a CakePHP plugin to convert a standard HTML page into a PDF.
 
-Because this project was made within a Wink installation, I consider it to be relevant research for my overall internship project. This project provided me with insight as to how Wink functions during the develop phase. This information would later be used to determine which tools would be used in prototypes.
+As this project was carried out within a Wink installation, I consider it to be relevant research for my overall internship project (. This project gave me an insight into how Wink works during the develop phase. This information would later be used to determine which tools would be used in prototypes.
 
 ## The process
 To fulfill this assignment, I needed to create a model, two views and a controller (CakePHP separates a website's logic into these components).
