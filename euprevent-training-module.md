@@ -10,7 +10,7 @@ My model consisted of an array of 'chapter' objects with properties identifying 
 
 `(Note: Usually you use a database table as a model, but this isn't a product that's going to need to change in the future. That's why a hardcoded array will do for now.)`
 
-I then needed to use CakePHP's form helpers to automatically generate a form from the model inside the view. When the user submits this form, the controller takes over and translates the responses into a usable array. It then redirects the user to another view where the PDF is built. This view takes the necessary information from the controller and filters it into the desired structure. The CakePHP PDF plugin converts the HTML page into a PDF.
+I then needed to use CakePHP's form helpers to automatically generate a form from the model inside the view. When the user submits this form, the controller takes over and translates the responses into a usable array. It then redirects the user to another view where the PDF is built. This view takes the necessary information from the controller and filters it into the desired structure. The styling is applied by a unique stylesheet and the CakePHP PDF plugin converts the HTML page into a PDF.
 
 ## The result
 Click on the image below to see the webpage in action.
