@@ -1,5 +1,5 @@
 ## Introduction
-The structure of this document may seem confusing at first. The problem definition is split into two parts. The first describes results from the discovery phase that have not yet been documented. This includes results from the following methods; 
+The structure of this document may seem confusing at first. The problem definition is split into two parts. The first describes results from the discover phase that have not yet been documented. This includes results from the following methods; 
 - The developer interview about Wink.
 - The survey about Eyetractives experiences and technical preferences. 
 - Watching a developer work in a Wink installation (day in the life).
