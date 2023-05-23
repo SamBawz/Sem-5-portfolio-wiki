@@ -24,8 +24,8 @@
 - [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
 - [!MVP findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/MVP-findings)
 - [!Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
-- [!Wink file upload](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/file-upload)
-- [!euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
+- [Wink file upload](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/file-upload)
+- [euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
 
 ##### Other products
 - [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/meedoeninlimburg)
