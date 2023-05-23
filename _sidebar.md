@@ -39,8 +39,8 @@
 <hr>
 
 ##### Learning outcomes
-- [!Professional duties](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/professional-duties)
-- [!Situation-orientation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/situation-orientation)
+- [Professional duties](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/professional-duties)
+- [Situation-orientation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/situation-orientation)
 - [!Future-Oriented Organisation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/future-oriented-organisation)
 - [!Investigative Problem Solving](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/investigative-problem-solving)
 - [!Personal Leadership](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-leadership)
