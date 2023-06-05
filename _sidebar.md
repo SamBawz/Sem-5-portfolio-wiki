@@ -20,6 +20,8 @@
 - [!Project plan](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - [JavaScript study](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/javaScript-study)
 - [Trend analysis](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/trend-analysis)
+- [Eyetractive survey answers](https://docs.google.com/spreadsheets/d/1-x6syPXsPgHi15T_62Ad8RSkLloyjTjfJRBQtWNg3jk/edit?usp=sharing)
+- [Public survey answers](https://docs.google.com/spreadsheets/d/1oQb_pDiXzV1T0ngngIKk5b5LbXnn2QDfAhAR9zW1lKs/edit?usp=sharing)
 - [Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
 - [List of recommended tools](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/list-of-tools)
 - [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
