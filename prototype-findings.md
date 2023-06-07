@@ -1,7 +1,12 @@
 ## Introduction
 During the define phase I identified three interesting JavaScript tools that I decided to test for viability in the development phase. These were Vue, Minze and Lit. The tests included a number of components using different techniques and functionalities. This document describes my final findings after integrating the tools into CakePHP 2 (the framework on which Wink is built) prototypes.
 
-All prototypes were different branches of my Github repository that can be found [here](https://github.com/SamBawz/cakephp2-base-template).
+All prototypes were different branches of my Github repository that can be found [here](https://github.com/SamBawz/cakephp2-base-template). Or if you want to directly look at a specific branch:
+- [Symbiote](https://github.com/SamBawz/cakephp2-base-template/tree/symbiote)
+- [Lit](https://github.com/SamBawz/cakephp2-base-template/tree/lit)
+- [Minze](https://github.com/SamBawz/cakephp2-base-template/tree/minze)
+- [React](https://github.com/SamBawz/cakephp2-base-template/tree/react)
+
 
 ## Research questions involved
 - "How might Eyetractive incorporate this JavaScript tool in the current workflow?"
