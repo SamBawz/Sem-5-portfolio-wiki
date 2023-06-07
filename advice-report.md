@@ -1,4 +1,7 @@
 ## Introduction
+This is the final document of the research project to investigate front-end
+libraries and/or frameworks for integration with Eyetractives' Wink product. Within this document you will find a summary of the research that was conducted, the relevant conclusions that can be drawn from the summary, and practical advice on how to select frameworks and/or tools to integrate with the Wink front-end.
+
 ## Research questions involved
 - "How might Eyetractive incorporate this JavaScript tool in the current workflow?"
 - "What knowledge is required to use the chosen tool at a basic level?"
