@@ -1,3 +1,5 @@
+Imo vind ik de star methode vrij slecht om de reden dat het eerder je verhaal structureert als een samenvatting dan als een kritische terugblik. De methode vermeld zelfs dat je op een positieve notitie moet eindigen, wat ik niet altijd reëel of oprecht vindt.
+
 ### Iterating
 Throughout the process I went back to my original research document several times to add new insights. This happened mostly during the define phase, as actually taking my considered tools into the field led to some practical revelations that I hadn't considered or found before. In addition, React released new documentation during this phase, detailing how to integrate React modularly into an existing project. This led me to choose React over Vue. These revisions could have been avoided or minimized by quickly and superficially trying out some JavaScript tools. At the same time, I'm not too bothered by these hiccups, as I specifically chose the double diamond method to allow for the possibility of revising
 earlier steps.
