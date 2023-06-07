@@ -30,7 +30,7 @@
 - [List of recommended tools](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/list-of-tools)
 - [Prototype repository](https://github.com/SamBawz/cakephp2-base-template)
 - [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
-- [!Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
+- [Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
 
 ##### Other products
 - [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/meedoeninlimburg)
