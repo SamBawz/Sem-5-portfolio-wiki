@@ -16,6 +16,51 @@ In the end, I decided to use another library instead. The library is called symb
 ## Screenshots
 As this project was created in an environment provided by Eyetractive, and is also created in their main product, it is not possible for me to link to a repository or include a project download. I can however, show some screenshots of the results.
 
-##### Lit component example
+<details><summary>Lit components</summary>
 
-##### Symbiote component example
+![lit_dropdown_element](uploads/b5256de63d90bbdda0a6764dab6407d6/lit_dropdown_element.png)
+`This component replaces a typical bootstrap dropdown button`
+
+![lit_dropdown_html](uploads/93019df93448d916962d9401d4345553/lit_dropdown_html.png)
+`The HTML looks like this and is a simplified version of the above code. `
+
+![lit_link_button_html](uploads/f1bb8a5958967492774e758a0bb4ccdc/lit_link_button_html.png)
+`Another example where a link button component is used to simplify the frontend.`
+
+![lit_link_button_js](uploads/874550a2e814985a4ba44df9e261e1a6/lit_link_button_js.png)
+`This is how the link button custom component is initialized from a JavaScript file`
+
+![lit_dropdown_loading](uploads/926fa6f5b11f374a2945f781d7060d03/lit_dropdown_loading.png)
+`The problem with this approach however, is that the components takes longer to load.`
+
+![lit_card](uploads/7657ecf10e7e696ef82e608af7e82a05/lit_card.png)
+`Another problem with Lit are the extra containers that break down the cascading styling.`
+
+![symbiote_card](uploads/4c60e7eb63d9a54579cd5ff1e697d843/symbiote_card.png)
+`The same card made with Symbiote, which doesn't have this issue.`
+</details>
+
+<details><summary>Symbiote components</summary>
+
+![symbiote_card](uploads/9276046021916402cdc10719e5dae8d1/symbiote_card.png)
+`Symbiote components do not require as many workarounds as Lit did. Here is a Symbiote slot component that automatically applies the styling for card.`
+
+![symbiote_card_html](uploads/955cd5d936177eb520335633bcc86cae/symbiote_card_html.png)
+`The simplified HTML looks like this. Notice that no Bootstrap classes are required. These are automatically applied.`
+
+![symbiote_modal_element](uploads/62f7560a693c2b17a4a3162adcd86383/symbiote_modal_element.png)
+`A modal made with Symbiote.`
+
+![symbiote_model_html](uploads/819b4b123b5cbbfaf541808d056e4001/symbiote_model_html.png)
+`The modals HTML looks like this and is a simplified version of the above code.`
+
+![symbiote_modal_js](uploads/e1001f58bd89b6cf5f0398413ed9a463/symbiote_modal_js.png)
+`The modals is initialized in JavaScript like this.`
+
+![full_page_modal_glitch](uploads/918bd601dda3fe62d17def9c5e79d5b6/full_page_modal_glitch.png)
+`Just like Lit however, there is a big issue where the time it take for components to initialize can cause flickers of HTML without styling. The modal especially, is problematic, as it covers the whole screen.`
+
+![full_page](uploads/faf2764fd9103ab1b577f96e2b7beba6/full_page.png)
+`This is what the page is supposed to look like.`
+
+</details>
