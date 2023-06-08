@@ -9,6 +9,7 @@ The Wink Symbiote template was created to be delivered with the advice report an
 ## Research methods involved
 - <img src="uploads/f89ce7b7ba8d92d048aeb5c0f4f1a2a3/logo-lab.png" width="20"/> Field trial
 - <img src="uploads/a66f184d0e4adf75c2af6e91fc027be1/logo-stepping-stones.png" width="20"/> Prototype
+- <img src="uploads/2c43f094ccf0fc43ca4aa505e7f2d580/logo-workshop.png" width="20"/> Proof of concept
 
 ## Swapping libraries
 At first I used Lit to create the template project. Later, however, I found that Lit had some pitfalls that were hard to spot beforehand.
