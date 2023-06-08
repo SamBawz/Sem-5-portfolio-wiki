@@ -1,5 +1,5 @@
 ## Introduction
-The Wink Symbiote template was created to be delivered with the advice report and to give Eyetractive an example of how the chosen library could be used with their product, Wink. Due to the many technical obstacles, I decided to partially abandon this product and focus on the [advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report). My reasoning can also be found there.
+The Wink Symbiote template was created to be delivered with the advice report and to give Eyetractive an example of how the chosen library could be used with their product, Wink. Due to the many technical obstacles, I decided to partially abandon this product and focus on the [advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report). My reasoning can also be found in this document.
 
 
 ## Swapping libraries
