@@ -1,6 +1,14 @@
 ## Introduction
 The Wink Symbiote template was created to be delivered with the advice report and to give Eyetractive an example of how the chosen library could be used with their product, Wink. Due to the many technical obstacles, I decided to partially abandon this product and focus on the [advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report). My reasoning can also be found in this document.
 
+## Research questions involved
+- "How might Eyetractive incorporate this JavaScript tool in the current workflow?"
+- "What knowledge is required to use the chosen tool at a basic level?"
+- "Do the functionalities of the chosen tool solve the defined problems?"
+
+## Research methods involved
+- <img src="uploads/f89ce7b7ba8d92d048aeb5c0f4f1a2a3/logo-lab.png" width="20"/> Field trial
+- <img src="uploads/a66f184d0e4adf75c2af6e91fc027be1/logo-stepping-stones.png" width="20"/> Prototype
 
 ## Swapping libraries
 At first I used Lit to create the template project. Later, however, I found that Lit had some pitfalls that were hard to spot beforehand.
