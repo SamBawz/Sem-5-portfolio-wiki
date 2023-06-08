@@ -15,3 +15,7 @@ In the end, I decided to use another library instead. The library is called symb
 
 ## Screenshots
 As this project was created in an environment provided by Eyetractive, and is also created in their main product, it is not possible for me to link to a repository or include a project download. I can however, show some screenshots of the results.
+
+##### Lit component example
+
+##### Symbiote component example
