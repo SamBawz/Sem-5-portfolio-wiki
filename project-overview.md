@@ -1,4 +1,4 @@
-### Discover phase
+## Discover phase
 
 The discovery phase was divided into two important categories. Firstly, I needed to educate myself on the current JavaScript landscape so that I could provide an informed opinion on the best way forward. Secondly, I needed to familiarize myself with my clients and the inner workings of Eyertractives' workflow so that I could provide personalized advice that is relevant to their situation.
 
@@ -16,17 +16,17 @@ To answer the research question "What are Eyetractives' preferences and experien
 
 To familiarize myself with Wink, find any complications that weren't in the original brief, and answer the questions "What is Wink used for, how does it work and what are its shortcomings?", I used the "day in the life" method to shadow developers working on Wink installations. I've also worked on a Wink installation myself on two occasions. This involved creating a [user interface to upload files to a server](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/file-upload), after which the user receives a hashed download link. The other project involved creating a [website where the user could select parts of a training module to be included in a PDF](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module). Finally, as part of the [survey](https://docs.google.com/spreadsheets/d/1-x6syPXsPgHi15T_62Ad8RSkLloyjTjfJRBQtWNg3jk/edit?usp=sharing) I conducted, I asked the developers of Wink what difficulties they faced when working on the product.
 
-### Define phase
+## Define phase
 
 The define phase was mainly about processing the conclusions from the discover phase. I also created a [problem tree](https://www.sambawz.nl/semester-5/project/Problem-tree.png) to better understand the relationships between the identified problems. All this was done in order to define a clear scope and goal for the project. The results can be found within the [problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition) document. The following research questions were answered in this step: "What are the problems that this project needs to solve? ", "What are the risks of the identified problems? What will happen if they are ignored?" and "What are the pros and cons of integrating a new JavaScript tool into the current workflow?".
 
-### Develop phase
+## Develop phase
 
 I started the development phase by deciding on the tools I would explore by making prototypes. First I made a short summary of my previous research and then I made a pitch in the form of a [list of recommended tools](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/list-of-tools). In this document I described our options, their advantages and disadvantages, and my final conclusion on which tools I found most valuable in the current context. This answered the research question "What JavaScript tool will comparably fit Eyetractives' needs, expertise, preferences and current workflow the most?". By discussing my suggested options, we eventually reached a consensus that I would explore the following tools in the penultimate phase: Minze, Lit and Vue.
 
 The next step was to start [field testing](https://github.com/SamBawz/cakephp2-base-template) the chosen tools. I quickly found that integrating a large framework like Vue into an existing CakePHP 2 project was not practical as it would require a major overhaul of the project structure. This newfound information eventually led me to choose React instead. I described these findings in the [prototyping results](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings) document. After discussing them with the stakeholders, we finally chose Lit as the tool I would use to create the MVP/Wink-template in the last phase.
 
-### Deliver phase
+## Deliver phase
 
 At this stage, the original scope and goal of the project began to shift. To answer the question "How might Eyetractive incorporate this JavaScript tool in the current workflow?" and "Do the functionalities of the chosen tool solve the defined problems?", I started to develop a [Lit template](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/mvp) within an empty Wink project, which could later be used by Eyetractive to quickly and easily adopt the library. During the development of this product, however, I encountered many obstacles, as obscure technicalities prevented me from using the library effectively. I tried many different workarounds, but eventually concluded that this would complicate the workflow too much (which was one of the stated side effects I wanted to avoid).
 
