@@ -30,7 +30,7 @@
 - [List of recommended tools](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/list-of-tools)
 - [Prototype repository](https://github.com/SamBawz/cakephp2-base-template)
 - [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
-- [!Wink Symbiote template](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/mvp)
+- [Wink Symbiote template](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/mvp)
 - [Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
 
 ##### Other products
