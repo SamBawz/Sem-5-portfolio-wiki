@@ -57,10 +57,10 @@ As this project was created in an environment provided by Eyetractive, and is al
 ![symbiote_modal_js](uploads/e1001f58bd89b6cf5f0398413ed9a463/symbiote_modal_js.png)
 `The modals is initialized in JavaScript like this.`
 
-![full_page_modal_glitch](uploads/918bd601dda3fe62d17def9c5e79d5b6/full_page_modal_glitch.png)
+![full_page_modal_glitch](uploads/468f8d4a50d34537fc62374b1c875a1e/full_page_modal_glitch.png)
 `Just like Lit however, there is a big issue where the time it take for components to initialize can cause flickers of HTML without styling. The modal especially, is problematic, as it covers the whole screen.`
 
-![full_page](uploads/faf2764fd9103ab1b577f96e2b7beba6/full_page.png)
+![full_page](uploads/6625df68ff39d2f4de0b011e28fc3867/full_page.png)
 `This is what the page is supposed to look like.`
 
 </details>
