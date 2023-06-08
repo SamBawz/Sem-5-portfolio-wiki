@@ -1,5 +1,3 @@
-# Includeer links naar andere wiki paginas!
-
 ### Discover phase
 
 The discovery phase was divided into two important categories. Firstly, I needed to educate myself on the current JavaScript landscape so that I could provide an informed opinion on the best way forward. Secondly, I needed to familiarize myself with my clients and the inner workings of Eyertractives' workflow so that I could provide personalized advice that is relevant to their situation.
