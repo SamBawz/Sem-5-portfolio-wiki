@@ -1,10 +1,6 @@
 # Includeer links naar andere wiki paginas!
 # Uitleg wat de dd fases zijn
 
-## Research questions 
-
-## Summary of the process
-
 ### Discover phase
 
 The discovery phase was divided into two important categories. Firstly, I needed to educate myself on the current JavaScript landscape so that I could provide an informed opinion on the best way forward. Secondly, I needed to familiarize myself with my clients and the inner workings of Eyertractives' workflow so that I could provide personalized advice that is relevant to their situation.
@@ -38,13 +34,4 @@ The next step was to start field testing the chosen tools. I quickly found that 
 At this stage, the original scope and goal of the project began to shift. To answer the question "How might Eyetractive incorporate this JavaScript tool in the current workflow?" and "Do the functionalities of the chosen tool solve the defined problems?", I started to develop a **Lit template** within an empty Wink project, which could later be used by Eyetractive to quickly and easily adopt the library. During the development of this product, however, I encountered many obstacles, as obscure technicalities prevented me from using the library effectively. I tried many different workarounds, but eventually concluded that this would complicate the workflow too much (which was one of the stated side effects I wanted to avoid).
 
 In order to still reach a satisfying conclusion, I contacted my stakeholders and explained the situation. Together we decided that it would be best for me to focus my attention on the advice report and provide a thorough document for them to consult in the future. Before I started working on this document, I used the technical knowledge I had gathered to look for a final alternative, which I included in the advice report. I also included the workarounds for the obstacles I encountered, so that I could still partially answer the earlier stated research questions and "What knowledge is required to use the chosen tool at a basic level?".
-
-## Answer to the main research question "How can the use of JavaScript add-ons improve the current front-end workflow of Eyetractive?"
-
-To answer this question, I used the conclusions from all the sub-questions, as well as what I had learned from the last meeting with the stakeholders. In this meeting we discussed the obstacles I had encountered and possible ways forward.
-
-To put it bluntly, there are currently no substantial JavaScript add-ons that are structured in such a way that Wink can easily accommodate them and at the same time provide a meaningful benefit to the current workflow. Without going into the technical details (which can be read in the advice report), both component-based libraries and frameworks fall short when added retrospectively to an existing project. Component-based libraries also have the problem of requiring hard-to-find functionality to work in the specific environment in which Wink is built. This refers to Wink's document orientated structure and the way Eyetractive currently works on live development servers. 
-
-However, there are options (which I won't recommend, but can suggest). In terms of libraries, both Stencil and Symbiote add functional custom components that can be used to centralise code, make the workflow easier for new developers, and make it easier to maintain the product as it grows in the future. The problems are that Symbiote doesn't perform fast enough, which is detrimental to the user experience, and Stencil requires an extra step in the workflow, which slows down and complicates development. In terms of frameworks, I have recommended both Vue and React as possible future additions if Wink is ever rebuilt using a different technology stack. These frameworks were chosen based on the
-conclusions of the trend analysis and the fact that the identified preferences matched the values of React and Vue. There are some technical differences between the two, but these have been clarified in the advice report.
 
