@@ -4,7 +4,7 @@
 - [!Reflection](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/reflection)
 ##### Management
 - [!Excel timesheet]() 
-- [!Logbook]() 
+- [!Personal logbook]() 
 - [!Feedback logbook]()
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage) 
 - [!Outlook agenda]()
