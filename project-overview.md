@@ -1,4 +1,5 @@
 # Includeer links naar andere wiki paginas!
+# Uitleg wat de dd fases zijn
 
 ## Discover phase
 
