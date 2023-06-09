@@ -1,7 +1,7 @@
 Imo vind ik de star methode vrij slecht om de reden dat het eerder je verhaal structureert als een samenvatting dan als een kritische terugblik. De methode vermeld zelfs dat je op een positieve notitie moet eindigen, wat ik niet altijd reëel of oprecht vindt.
 
 # [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection) - Personal goals
-To reflect on the more personal and professional side of this internship, I will use the CARL model. This model is perfect for helping summarize what was important to me during this internship, as it focuses on past experiences, action that were taken in response, the results of those actions and the what I learned from that.
+To reflect on the more personal and professional side of this internship, I will use the CARL model. This model is perfect for summarising what was important to me during this internship as it focuses on past experiences, actions taken in response, the results of those actions and what I learned from them.
 
 ### C - The context of past experiences
 My last internship during the MBO 'Applicatieontwikkkelaar' course I followed was similar to this one. I completed my internship in an online software-based company, that used PHP to create a content management system for managing data relating to the then relatively new 'Algemene verordening gegevensbescherming'. This meant that I had to create forms, tables and pass data between views in much the same way as Wink does. However, I focused more on the JavaScript side of things, using jQuery to manipulate the DOM and create interactable elements.
@@ -15,7 +15,9 @@ Because of my past experiences, it was very important for me to prove to myself 
 My current experience compared to my last internship feels like a night and day difference. Having clear goals has pushed me to be more proactive in my communication. This has led to increased productivity and helped me to get feedback when needed. However, I still struggle with small talk, especially during breaks when colleagues talk about personal matters. I feel this is something that will change over time as I still need to adapt and open up to people. Despite this, the specific environment did not make me feel bad about these moments. I have been open about my problems and, judging by the way my colleagues treat me, I feel that they accept this part of me.
 
 ### L - The lessons that were learned
-The magic word that I learned from this is'proactive'
+The magic word I have learnt from this is 'proactive'. In the past I have tended to wait for people to tell me what to do or what they are thinking. This is not a healthy approach because, as I said, not everyone is direct about what they want and most people don't want to be essentially babysitting someone. In some cases you have to make decisions for yourself and in the past I was too insecure to do that. To be more proactive, I need to set goals, expectations, plans and deadlines in advance. This way I can hold people accountable if an expectation is not met (including myself). This helps me to communicate and manage my productivity.
+
+I have also learnt that it is beneficial to be a little more honest about yourself in advance, even if it is scary. Trying to completely change who you are just to fit into an environment is not realistic. Instead, asking the environment to accommodate you, even just a little, makes a world of difference.
 
 # General observations
 
