@@ -1,5 +1,3 @@
-Imo vind ik de star methode vrij slecht om de reden dat het eerder je verhaal structureert als een samenvatting dan als een kritische terugblik. De methode vermeld zelfs dat je op een positieve notitie moet eindigen, wat ik niet altijd reëel of oprecht vindt.
-
 # [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection) - Personal goals
 To reflect on the more personal and professional side of this internship, I will use the CARL model. This model is perfect for summarising what was important to me during this internship as it focuses on past experiences, actions taken in response, the results of those actions and what I learned from them.
 
@@ -19,8 +17,7 @@ The magic word I have learnt from this is 'proactive'. In the past I have tended
 
 I have also learnt that it is beneficial to be a little more honest about yourself in advance, even if it is scary. Trying to completely change who you are just to fit into an environment is not realistic. Instead, asking the environment to accommodate you, even just a little, makes a world of difference.
 
-# General observations
-
+# General observations throughout my project
 
 ### Iterating
 Throughout the process I went back to my original research document several times to add new insights. This happened mostly during the define phase, as actually taking my considered tools into the field led to some practical revelations that I hadn't considered or found before. In addition, React released new documentation during this phase, detailing how to integrate React modularly into an existing project. This led me to choose React over Vue. These revisions could have been avoided or minimized by quickly and superficially trying out some JavaScript tools. At the same time, I'm not too bothered by these hiccups, as I specifically chose the double diamond method to allow for the possibility of revising
