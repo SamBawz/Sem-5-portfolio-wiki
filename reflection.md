@@ -1,6 +1,6 @@
 Imo vind ik de star methode vrij slecht om de reden dat het eerder je verhaal structureert als een samenvatting dan als een kritische terugblik. De methode vermeld zelfs dat je op een positieve notitie moet eindigen, wat ik niet altijd reëel of oprecht vindt.
 
-# [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection)
+# [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection) - Personal goals
 To reflect on the more personal and professional side of this internship, I will use the CARL model. This model is perfect for helping summarize what was important to me during this internship, as it focuses on past experiences, action that were taken in response, the results of those actions and the what I learned from that.
 
 ### C - The context of past experiences
