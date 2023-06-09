@@ -17,6 +17,8 @@ The magic word I have learnt from this is 'proactive'. In the past I have tended
 
 I have also learnt that it is beneficial to be a little more honest about yourself in advance, even if it is scary. Trying to completely change who you are just to fit into an environment is not realistic. Instead, asking the environment to accommodate you, even just a little, makes a world of difference.
 
+# What I learned
+
 # General observations throughout my project
 
 ### Redefining the final product
