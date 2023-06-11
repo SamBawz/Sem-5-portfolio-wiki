@@ -7,3 +7,7 @@ Business, sustainable and ethical factors = you take into consideration business
 Manage execution = you create a project plan and monitor your project including the research activities, time, money, risks and the quality of the solution which is valuable for the organisation.
 
 <hr>
+
+### Products pertaining to this learning outcome
+
+### Why I think I fulfill this learning outcome
