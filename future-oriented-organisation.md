@@ -22,4 +22,4 @@ During my research into JavaScript tools, I had to consider legitimacy in the fo
 
 From the beginning, I had to manage several aspects of my overarching project by setting and defining expectations, timelines, research questions and associated research methods. These elements are all documented in the project plan. I used external tools such as Excel timesheets, Outlook agendas and Trello to monitor these matters. I also validated the quality of my products by holding repeated meetings at each phase. The risks of the proposed solution and the defined problems were discussed and analysed in the problem definition document.
 
-[<- previous learning outcome]() | [next learning outcome ->]()
+[<- previous learning outcome](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/situation-orientation) | [next learning outcome ->](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/investigative-problem-solving)
