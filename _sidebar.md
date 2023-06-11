@@ -7,7 +7,7 @@
 - [Personal logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-logbook)
 - [Feedback logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage) 
-- [!Outlook agenda]()
+- [Outlook agenda](https://www.sambawz.nl/semester-5/other/agenda.pdf)
 ##### Internship preparation
   - [Personal portfolio](https://sambawz.nl/)
   - [CV](https://sambawz.nl/semester-4/CV-Sam-Bos.pdf)
