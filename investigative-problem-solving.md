@@ -23,4 +23,4 @@ Before starting this project, I had made a list of products within the project p
 
 Finally, I validated the results of my research with my clients after each phase. This can be read in the feedback logbook and in the version history of most documents. In some cases I had asked for feedback between phases, which I mostly noted in the more detailed personal logbook (which was not very practical in retrospect). The research findings were discussed and used in several summarising research documents (the problem definition, the prototype findings and the advice report). These documents described how I used the findings to decide on my next steps. The chronological overview includes a summary of this whole process.
 
-[<- previous learning outcome]() | [next learning outcome ->]()
+[<- previous learning outcome](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/future-oriented-organisation) | [next learning outcome ->](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-leadership)
