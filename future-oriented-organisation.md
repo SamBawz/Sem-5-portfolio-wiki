@@ -9,5 +9,10 @@ Manage execution = you create a project plan and monitor your project including 
 <hr>
 
 ### Products pertaining to this learning outcome
+- Project plan
+- Trello
+- Timesheet
+- Problem definition (the risk assessment)
+- Feedback logbook (quality verification through attunements)
 
 ### Why I think I fulfill this learning outcome
