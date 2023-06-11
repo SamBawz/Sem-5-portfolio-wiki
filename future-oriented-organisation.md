@@ -13,6 +13,6 @@ Manage execution = you create a project plan and monitor your project including 
 - Trello
 - Timesheet
 - Problem definition (the risk assessment)
-- Feedback logbook (quality verification through attunements)
+- Feedback logbook (quality validation through attunements)
 
 ### Why I think I fulfill this learning outcome
