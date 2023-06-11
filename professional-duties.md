@@ -22,3 +22,4 @@ Most of the requirements of the professional duties can be found in the outcomes
 
 Eyetractive focuses on and sells custom web solutions, with the occasional 'simpler' front-end product (think personalised WordPress websites). This context fits perfectly with that of media design and my personal goal of becoming a front-end web developer (with a little back-end experience). The projects I've worked on haven't always been directly related to IT, but I've worked on the front-end of several websites and even on the back-end of several 'Wink' applications. Most of these projects had stakeholders with whom I had to communicate.
 
+[Next learning outcome ->](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/situation-orientation)
