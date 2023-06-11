@@ -9,11 +9,13 @@ Manage execution = you create a project plan and monitor your project including 
 <hr>
 
 ### Products pertaining to this learning outcome
-- Project plan
-- Trello
-- Timesheet
-- Problem definition (the risk assessment)
-- Feedback logbook (quality validation through attunements)
+- [Project plan](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
+- [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage)
+- [Timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet)
+- [Outlook agenda](https://www.sambawz.nl/semester-5/other/agenda.pdf)
+- [Problem definition (the risk assessment)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
+- [Problem tree diagram](https://www.sambawz.nl/semester-5/project/Problem-tree.png)
+- [Feedback logbook (quality validation through meetings)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
 
 ### Why I think I fulfill this learning outcome
 During my research into JavaScript tools, I had to consider legitimacy in the form of software licences. MIT-licensed (or open-source) software was favoured in this process because it presented fewer legal risks, in addition to having an open repository that could be scanned for malware. I mentioned this in my documents as well. I also made sure to ask my boss to what extent I could share the work I had done on their workstation. As a result, some products are only presented through screenshots or videos. I deliberately did not use file-sharing platforms such as Dropbox on their workstation.
