@@ -18,4 +18,4 @@ To work as an intern at Eyetractive, I had to adapt to the company's processes. 
 
 The products I made were relevant to the other developers as well as to real customers. The results have been used as real products and can be found in several live environments, such as [SOLKs websites](https://solkcentrum.nl/). I've also worked on the front-end of several websites and even on the back-end of several 'Wink' applications. Most of these projects had stakeholders with whom I had to communicate.
 
-[<- previous learning outcome]() | [next learning outcome ->]()
+[<- previous learning outcome](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/professional-duties) | [next learning outcome ->](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/future-oriented-organisation)
