@@ -5,7 +5,6 @@
 ##### Management
 - [Excel timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet) 
 - [Personal logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-logbook)
-- [Personal logbook](https://www.sambawz.nl/semester-5/other/Personal-logbook.pdf) 
 - [Feedback logbook](https://www.sambawz.nl/semester-5/other/Feedback-logbook.pdf)
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage) 
 - [!Outlook agenda]()
