@@ -4,8 +4,8 @@
 - [!Reflection](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/reflection)
 ##### Management
 - [!Excel timesheet]() 
-- [!Personal logbook]() 
-- [!Feedback logbook]()
+- [Personal logbook](https://www.sambawz.nl/semester-5/project/Personal-logbook.pdf) 
+- [Feedback logbook](https://www.sambawz.nl/semester-5/project/Feedback-logbook.pdf)
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage) 
 - [!Outlook agenda]()
 ##### Internship preparation
