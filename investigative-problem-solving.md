@@ -13,6 +13,7 @@ Appropriate solutions = you use the results from your research to create valuabl
 - [Project plan (list of products with their assiociated research methods)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - All research products utilizing CMD methods
 - [Feedback logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
+- Research documents version history
 - [Chronological overview](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-overview)
 
 ### Why I think I fulfill this learning outcome
@@ -20,4 +21,4 @@ I initially identified the problems and objectives of the project anecdotally th
 
 Before starting this project, I had made a list of products within the project plan. This list included the research questions to be answered and the CMD research methods to be used to gather the necessary information. You can see which methods I ended up using by clicking through my project products in the sidebar. I made sure that the research methods were spread reasonably evenly across all the categories.
 
-Finally, I validated the results of my research with my clients after each phase. This can be read in the feedback logbook. In some cases I had asked for feedback between phases, which I mostly noted in the more detailed personal logbook (which was not very practical in retrospect). The research findings were discussed and used in several summarising research documents (the problem definition, the prototype findings and the advice report). These documents described how I used the findings to decide on my next steps. The chronological overview includes a summary of this whole process.
+Finally, I validated the results of my research with my clients after each phase. This can be read in the feedback logbook and in the version history of most documents. In some cases I had asked for feedback between phases, which I mostly noted in the more detailed personal logbook (which was not very practical in retrospect). The research findings were discussed and used in several summarising research documents (the problem definition, the prototype findings and the advice report). These documents described how I used the findings to decide on my next steps. The chronological overview includes a summary of this whole process.
