@@ -9,5 +9,9 @@ Appropriate solutions = you use the results from your research to create valuabl
 <hr>
 
 ### Products pertaining to this learning outcome
+- Project plan (list of products with their assiociated research methods)
+- Problem definition
+- All research products utilizing CMD methods
+- Feedback logbook
 
 ### Why I think I fulfill this learning outcome
