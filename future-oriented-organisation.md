@@ -16,3 +16,5 @@ Manage execution = you create a project plan and monitor your project including 
 - Feedback logbook (quality validation through attunements)
 
 ### Why I think I fulfill this learning outcome
+During my research into JavaScript tools, I had to consider legitimacy in the form of software licences. MIT-licensed (or open-source) software was favoured in this process because it presented fewer legal risks, in addition to having an open repository that could be scanned for malware. I also made sure to ask my boss to what extent I could share the work I had done on their workstation. As a result, some products are only presented through screenshots or videos. I have deliberately not used file sharing platforms like dropbox on their workstation.
+
