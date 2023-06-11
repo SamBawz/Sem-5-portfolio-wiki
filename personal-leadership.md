@@ -5,3 +5,7 @@ Entrepreneurial = you take the lead in your own project, both planning as well a
 Pay attention to your own learning ability = you can reflect on your own actions, ask and receive feedback on your actions and look for further opportunities and possibilities that flow from that feedback and that you are aware of your development as an IT professional
 
 <hr>
+
+### Products pertaining to this learning outcome
+
+### Why I think I fulfill this learning outcome
