@@ -7,18 +7,19 @@ Pay attention to your own learning ability = you can reflect on your own actions
 <hr>
 
 ### Products pertaining to this learning outcome
-- Project plan (approach and planning)
-- Problem definition
-- Prototype findings
-- Advice report
-- Chronological overview of the project
-- Excel timesheet
-- Trello
-- Outlook agenda
-- Project proposal (goals)
-- Reflection
-- Personal logbook
-- Feedback logbook
+- [Project plan (approach and planning)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
+- [Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
+- [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
+- [Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
+- [Chronological overview of the project](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-overview)
+- [Excel timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet)
+- [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage)
+- [Outlook agenda](https://www.sambawz.nl/semester-5/other/agenda.pdf)
+- [Project proposal (goals)](https://sambawz.nl/semester-4/Project-Proposal-Sam-Bos.pdf)
+- [Reflection](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/reflection)
+- [Personal logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-logbook)
+- [Feedback logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
+- Research documents version history
 
 ### Why I think I fulfill this learning outcome
 I took the initiative in communication and made my own decisions about the approach and content of this project. This can be seen in the project plan, which outlines my approach, and in my detailed explanations of why I made the decisions I did at each stage of the project. These texts can be found in all the phase defining documents, i.e. the project plan, the problem definition, the prototype findings and the advice report. I have also summarised my approach and reasoning in the chronological overview page that can be found in the sidebar. To keep track of my progress, I used several external tools, such as Excel to track my hours, or Outlook agendas to plan my activities.
