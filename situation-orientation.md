@@ -9,7 +9,7 @@ Authentic context = you are embedded in an IT environment and work on a given IT
 <hr>
 
 ### Products pertaining to this learning outcome
-- All 'Other products' in the sidebar.
+- All 'Other products' in the sidebar. These were the products I created for Eyetractives clients.
 
 ### Why I think I fulfill this learning outcome
 To work as an intern at Eyetractive, I had to adapt to the company's processes. This meant using public Outlook agendas, attending weekly stand-ups on Mondays and communicating with stakeholders. After each task and throughout the day, I made sure to update my boss and/or mentor on the progress I'd made. This was extremely important as Eyetractive is a small company that does not make much use of many external tools to manage the workflow. Although they used Jira, they could not add me to their team because it meant they had to pay extra for the service.
