@@ -6,7 +6,6 @@
 - [Excel timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet) 
 - [Personal logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-logbook)
 - [Feedback logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
-- [Feedback logbook](https://www.sambawz.nl/semester-5/other/Feedback-logbook.pdf)
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage) 
 - [!Outlook agenda]()
 ##### Internship preparation
