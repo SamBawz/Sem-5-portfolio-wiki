@@ -7,5 +7,10 @@ Pay attention to your own learning ability = you can reflect on your own actions
 <hr>
 
 ### Products pertaining to this learning outcome
+- Project plan (approach and planning)
+- Project proposal (goals)
+- Reflection
+- Feedback log
 
 ### Why I think I fulfill this learning outcome
+Took the iniative in communication and made my own descisions relating to the approach and content of this project.
