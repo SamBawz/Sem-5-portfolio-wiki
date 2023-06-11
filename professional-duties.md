@@ -10,8 +10,8 @@ In line with the IT-area =  You deliver professional products that are character
 
 ### Products pertaining to this learning outcome
 - All of the research-based 'Project products' in the sidebar.
-- Wink file upload
-- euPrevent training module
+- [Wink file upload](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/file-upload)
+- [euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
 - [Meedoeninlimburg WordPress conversion](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/meedoeninlimburg)
 - [Garage logo design](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/garage-logo)
 - [SOLK animation](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/SOLK-animation)
