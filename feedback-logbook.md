@@ -1,0 +1,3 @@
+In my project plan, I noted that I would have a meeting with my stakeholders after each phase. To keep track of the feedback I received during these moments, I created a logbook. Note that the personal logbook contains a more detailed log, the purpose of this book was to summarise the meeting at each phase.
+
+You can find the logbook [here](https://www.sambawz.nl/semester-5/other/Feedback-logbook.pdf).
