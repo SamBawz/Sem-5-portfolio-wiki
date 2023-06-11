@@ -7,3 +7,7 @@ Different perspectives and effective approach = you use a variety of research st
 Appropriate solutions = you use the results from your research to create valuable solutions and validate these with the relevant stakeholders.
 
 <hr>
+
+### Products pertaining to this learning outcome
+
+### Why I think I fulfill this learning outcome
