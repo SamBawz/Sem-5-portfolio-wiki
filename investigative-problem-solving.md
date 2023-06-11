@@ -13,7 +13,7 @@ Appropriate solutions = you use the results from your research to create valuabl
 - [Project plan (list of products with their assiociated research methods)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - All research products utilizing CMD methods
 - [Feedback logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
-- Research documents version history
+- The version history of various research documents
 - [Chronological overview](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-overview)
 
 ### Why I think I fulfill this learning outcome
