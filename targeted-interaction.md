@@ -5,3 +5,7 @@ Communicate appropriately = you make sure that your communication has the right 
 Partners = the different stakeholders in the project to which you pay attention to and whose interest in the project are clear to you.
 
 <hr>
+
+### Products pertaining to this learning outcome
+
+### Why I think I fulfill this learning outcome
