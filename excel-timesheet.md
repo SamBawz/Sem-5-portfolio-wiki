@@ -1,3 +1,3 @@
-I used an Excel spreadsheet to keep track of my hours between project related tasks and tasks I received from the company. Note that time spent on school-related tasks at home is not included in this spreadsheet. Only time spent in the office is included. However, as I did not have a full-time contract with the company, I spent a lot of time working on school-related tasks at home.
+I used an Excel spreadsheet to keep track of my hours between project related tasks and tasks I received from the company. Note that time spent on school-related tasks at home is not included in this spreadsheet. Only time spent in the office is included. This is important to note, as I did not have a full-time contract with the company so I spent a lot of time working on school-related tasks at home. The last two weeks are also not included because of the portfolio deadline.
 
 You can find the spreadsheet [here](https://www.sambawz.nl/semester-5/other/sam-hours.pdf)
