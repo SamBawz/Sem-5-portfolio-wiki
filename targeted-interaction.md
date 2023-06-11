@@ -7,9 +7,9 @@ Partners = the different stakeholders in the project to which you pay attention 
 <hr>
 
 ### Products pertaining to this learning outcome
-- Project plan (stakeholders)
-- Personal logbook
-- Feedback logbook
+- [Project plan (stakeholders)]()
+- [Personal logbook]()
+- [Feedback logbook]()
 - The version history of various research documents
 
 ### Why I think I fulfill this learning outcome
