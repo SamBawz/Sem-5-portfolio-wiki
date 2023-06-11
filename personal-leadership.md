@@ -26,4 +26,4 @@ I took the initiative in communication and made my own decisions about the appro
 
 In my project proposal, I set out a list of goals that I wanted to achieve during this internship. These goals were both soft skills and more practical skills. In the reflection, I reflected on these goals and detailed how I had planned my approach. I also asked for feedback after each phase and on each document. The phase-specific feedback can be found in the feedback logbook, while a more detailed log can be found in the personal logbook. The personal logbook also contains the feedback I received from teachers and my mentor. Finally, I kept a version history in all my documents. This includes document-specific feedback and lists when and how I addressed that feedback.
 
-[<- previous learning outcome]() | [next learning outcome ->]()
+[<- previous learning outcome](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/investigative-problem-solving) | [next learning outcome ->](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/targeted-interaction)
