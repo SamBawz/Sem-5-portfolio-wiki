@@ -21,6 +21,13 @@ I have also learnt that it is beneficial to be a little more honest about yourse
 
 # General observations throughout my project
 
+## What went well
+
+## What could've gone better
+
+## What I learned
+Even though I found my final conclusions a little disappointing, I had learned a lot of valuable information this semester.
+
 ### Redefining the final product
 Throughout this process, I had several project-changing conclusions that I had to work through. I had to add new insights to earlier research documents, completely change my mind about the JavaScript tools I wanted to test, and even redefine the goals and scope of my final product. I found it difficult to account for these changes because I lacked the foresight to see them coming. When I started the project, I had essentially no knowledge of the inner workings of JavaScript frameworks. Gathering the necessary information to decide which tools to explore alone took an entire phase. By the time I got around to testing, I was almost halfway through the semester and still didn't know all the drawbacks of component-based libraries. Ultimately, I had to draw the line somewhere, and that's why I decided to focus on an advisory report rather than an mvp using a library. My previous conclusions had all been relatively negative, and although I really wanted to provide something tangible, I didn't think Eyetractive would use any library I would recommend. It was a difficult decision, but one I had to make in the end.
 
