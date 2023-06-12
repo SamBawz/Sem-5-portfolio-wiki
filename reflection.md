@@ -1,5 +1,5 @@
 # [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection) - Personal goals
-To reflect on the more personal and professional side of this internship, I will use the CARL model. This model is perfect for summarising what was important to me during this internship as it focuses on past experiences, actions taken in response, the results of those actions and what I learned from them.
+To reflect on the more personal and professional side of this internship, I will use the CARL model. This model focuses on past experiences, actions taken in response, the results of those actions and what I learned from them.
 
 ### C - The context of past experiences
 My last internship during the MBO 'Applicatieontwikkkelaar' course I followed was similar to this one. I completed my internship in an online software-based company, that used PHP to create a content management system for managing data relating to the then relatively new 'Algemene verordening gegevensbescherming'. This meant that I had to create forms, tables and pass data between views in much the same way as Wink does. However, I focused more on the JavaScript side of things, using jQuery to manipulate the DOM and create interactable elements.
