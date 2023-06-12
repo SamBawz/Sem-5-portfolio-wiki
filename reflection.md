@@ -17,7 +17,7 @@ The magic word I have learnt from this is 'proactive'. In the past I have tended
 
 I have also learnt that it is beneficial to be a little more open about my preferences or weaknesses, even if I find it difficult. The interview I had to get this internship was as much about the company getting to know me as it was about me getting to know the company and how it would accommodate me. Trying to fit into an environment that does not suit you is not realistic.
 
-# General reflection
+# General reflection - the project
 
 ### What went well
 
