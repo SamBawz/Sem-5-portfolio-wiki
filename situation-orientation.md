@@ -9,7 +9,7 @@ Authentic context = you are embedded in an IT environment and work on a given IT
 <hr>
 
 ### Products pertaining to this learning outcome
-- All 'Other products' in the sidebar. These were the products I created for Eyetractives clients.
+- All 'Other products' in the sidebar, these were the products I created for Eyetractives clients
 - [Wink file upload](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/file-upload)
 - [euPrevent training module](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/euprevent-training-module)
 
