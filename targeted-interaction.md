@@ -10,6 +10,7 @@ Partners = the different stakeholders in the project to which you pay attention 
 - [Project plan (stakeholders)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - [Personal logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/personal-logbook)
 - [Feedback logbook](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/feedback-logbook)
+- [Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
 - The version history of various research documents
 
 ### Why I think I fulfill this learning outcome
