@@ -11,7 +11,7 @@ Manage execution = you create a project plan and monitor your project including 
 ### Products pertaining to this learning outcome
 - [Project plan](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage)
-- [Timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet)
+- [Excel timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet)
 - [Outlook agenda](https://www.sambawz.nl/semester-5/other/agenda.pdf)
 - [Problem definition (the risk assessment)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
 - [Problem tree diagram](https://www.sambawz.nl/semester-5/project/Problem-tree.png)
