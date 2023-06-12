@@ -36,7 +36,12 @@ One of the most difficult aspects of this project was managing my time. The subj
 It was also difficult to keep track of my activities because I couldn't use Jira like the rest of my colleagues. Adding an extra person to the Jira team meant that Eyetractive had to pay to use it. Instead of Jira, I used the Outlook calendar, which I had a separate account for on my personal computer. This meant I had to keep track of two different calendars. Due to my difficulties in the discover phase, I got instructed by my mentor to create a quick but more detailed schedule for the last eight weeks. This has helped me visualize how long I had left and prioritise tasks accordingly. When I initially created the project plan, the schedule was intentionally generic to account for changes in the double diamond process. Next time however, I will attempt to create a more detailed schedule, just like I had done in the last few weeks.
 
 ## What I learned
-Even though I found my final conclusions a little disappointing, I had learned a lot of valuable information this semester.
+Although I found my final result a little disappointing, I had learnt a lot of valuable information this semester. Firstly, my work ethic was much better and I managed to be more proactive in many ways. This was partly due to the preparations I made in the project plan, which helped me to keep my momentum. In terms of information, I also learned more than most semesters. This project made me delve into the basics of the JavaScript landscape and taught me a lot about the history of web development. This is a difficult subject due to the variety of technology stacks that are currently possible. Up until now, I had essentially followed the advice of other people when it comes to the addons I would use in my projects. Now I feel confident enough to make my own informed decisions. 
+
+Having spent this semester learning about it, I feel more confident in making informed decisions in the future.
+
+This has taught me the importance of being proactive, as having regular meetings and other arrangements has really helped me to keep my momentum going.
+
 
 
 
