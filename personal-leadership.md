@@ -8,10 +8,11 @@ Pay attention to your own learning ability = you can reflect on your own actions
 
 ### Products pertaining to this learning outcome
 - [Project plan (approach and planning)](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-plan)
-- [Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
-- [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
-- [Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
-- [Chronological overview of the project](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-overview)
+- Detailed reasoning behind a multitude of decisions, which can be found in:
+  - [Problem definition](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/problem-definition)
+  - [Prototype findings](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/prototype-findings)
+  - [Advice report](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/advice-report)
+  - [Chronological overview](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/project-overview)
 - [Excel timesheet](https://git.fhict.nl/I479233/semester-5-portfolio/-/wikis/excel-timesheet)
 - [Trello](https://trello.com/b/YckXlOcK/eyetractive-stage)
 - [Outlook agenda](https://www.sambawz.nl/semester-5/other/agenda.pdf)
