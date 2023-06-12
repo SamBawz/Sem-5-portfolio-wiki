@@ -17,16 +17,13 @@ The magic word I have learnt from this is 'proactive'. In the past I have tended
 
 I have also learnt that it is beneficial to be a little more honest about yourself in advance, even if it is scary. Trying to completely change who you are just to fit into an environment is not realistic. Instead, asking the environment to accommodate you, even just a little, makes a world of difference.
 
-# What I learned
-
 # General observations throughout my project
 
 ## What went well
 
-## What could've gone better
+I am particularly proud of how my research was structured and the preparations I took beforehand. Having set clear conditions helped enormously in planning and made sure I could get into an uninterrupted flow. By keeping track of matters suchs as my hours or feedback right from the start, I made it a lot easier to manage the project as well. Lastly I am also very proud of the initiative I took in communicating. This is something I had trouble with in the past and I had set as a goal in the project proposal. Making clear arrangements for meetings also helped enourmesly with this.
 
-## What I learned
-Even though I found my final conclusions a little disappointing, I had learned a lot of valuable information this semester.
+## What could've gone better
 
 ### Redefining the final product
 Throughout this process, I had several project-changing conclusions that I had to work through. I had to add new insights to earlier research documents, completely change my mind about the JavaScript tools I wanted to test, and even redefine the goals and scope of my final product. I found it difficult to account for these changes because I lacked the foresight to see them coming. When I started the project, I had essentially no knowledge of the inner workings of JavaScript frameworks. Gathering the necessary information to decide which tools to explore alone took an entire phase. By the time I got around to testing, I was almost halfway through the semester and still didn't know all the drawbacks of component-based libraries. Ultimately, I had to draw the line somewhere, and that's why I decided to focus on an advisory report rather than an mvp using a library. My previous conclusions had all been relatively negative, and although I really wanted to provide something tangible, I didn't think Eyetractive would use any library I would recommend. It was a difficult decision, but one I had to make in the end.
@@ -37,6 +34,11 @@ Nevertheless, I am glad that I decided to use the double diamond method, as it a
 One of the most difficult aspects of this project was managing my time. The subject matter was incredibly broad, and I had a tendency to overcomplicate my field research because I found it interesting and wanted to dig deeper, even if the topic was not always entirely relevant to the project. As a junior developer who had only used React a few times, it was also hard to see what information I needed to know in order to give good (future-proof) advice on the subject of front-end tools. If I were to do a similar project in the future, I would have the experience to know where to reduce the amount of research in the define phase. I think I would also put more constraints on this phase. Both in terms of time and content.
 
 It was also difficult to keep track of my activities because I couldn't use Jira like the rest of my colleagues. Adding an extra person to the Jira team meant that Eyetractive had to pay to use it. Instead of Jira, I used the Outlook calendar, which I had a separate account for on my personal computer. This meant I had to keep track of two different calendars. Due to my difficulties in the discover phase, I got instructed by my mentor to create a quick but more detailed schedule for the last eight weeks. This has helped me visualize how long I had left and prioritise tasks accordingly. When I initially created the project plan, the schedule was intentionally generic to account for changes in the double diamond process. Next time however, I will attempt to create a more detailed schedule, just like I had done in the last few weeks.
+
+## What I learned
+Even though I found my final conclusions a little disappointing, I had learned a lot of valuable information this semester.
+
+
 
 ### Using the DOT framework instead of the more general CMD methods
 
