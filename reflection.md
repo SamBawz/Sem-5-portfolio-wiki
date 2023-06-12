@@ -1,4 +1,4 @@
-# [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection) - Personal goals
+# [CARL-method](https://www.techtarget.com/whatis/definition/model-of-reflection) - personal goals
 To reflect on the more personal and professional side of this internship, I will use the CARL model. This model focuses on past experiences, actions taken in response, the results of those actions and what I learned from them.
 
 ### C - The context of past experiences
